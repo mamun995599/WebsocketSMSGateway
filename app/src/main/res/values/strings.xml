@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WebSocket SMS Gateway</string>
+    <string name="server_status">Server Status</string>
+    <string name="websocket_port">WebSocket Port</string>
+    <string name="default_port_hint">Default: 8000 (leave empty for default)</string>
+    <string name="connected_devices">Connected Clients</string>
+    <string name="websocket_console">WebSocket Console</string>
+    <string name="server_running">Server Running</string>
+    <string name="server_stopped">Server Stopped</string>
+    <string name="no_devices_connected">No clients connected</string>
+    <string name="no_logs">No logs yet</string>
+    <string name="clear_logs">Clear</string>
+    <string name="ip_addresses">Server Address</string>
+    <string name="sim_info">SIM Information</string>
+    <string name="notification_channel_name">WebSocket SMS Gateway Service</string>
+    <string name="notification_channel_desc">Keeps WebSocket SMS Gateway running in background</string>
+</resources>
